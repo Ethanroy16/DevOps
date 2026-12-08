@@ -31,4 +31,5 @@ jobs:
           cache: maven
 
       - name: Run Maven Tests
+        working-directory: ./todo-list
         run: mvn --batch-mode clean test
